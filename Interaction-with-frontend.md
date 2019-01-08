@@ -1,5 +1,26 @@
 **2 main routes:** 1. Job Management
                    2. Database Access
 
+## Job Management
+* GET "/api/jobs/analyzers": get a list of all available analyzers
+* GET "/api/jobs/:analyzer/start": start a job for a specific analyzer
+* GET "/api/jobs/": get all existing jobs
+* GET "/api/jobs/:jobId": get status, startingTime, finishingTime and result of a specific job
+* DELETE "/api/jobs/:jobId": delete a specific job
+* GET "/api/jobs/:jobID/status": get status of a specific job 
+* GET "/api/jobs/:jobID/result": get result of a specific job
+* GET "/api/jobs/:jobID/runtime": get the difference between finishing and start time of a specific job
+
+## Database Access
+* GET "/api/db/tables": get the names of all tables 
+* GET "/api/db/columns": get the names of all columns of all tables 
+* GET "/api/db/schemas": get the names of all schemas 
+* GET "/api/db/data": get each table name with all column names with their datatypes
+* GET "/api/db/data/:table": get for a specific table name all column names with their datatypes and exemplary the first 10 rows of the table
+* GET "/api/db/rows/:table": get exemplary the first 10 rows of the table
+* GET "/api/db/rows/:table/:n": get exemplary the first n rows of the table
+* GET "/api/db/version/:product": get the version number of the used product, accepted product names are "jdbc" for the jdbc driver version and "db" for the database name and version number
+
+               
 
                
