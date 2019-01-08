@@ -1,6 +1,3 @@
-**2 main routes:** 1. Job Management
-                   2. Database Access
-
 ## Job Management
 * GET "/api/jobs/analyzers": get a list of all available analyzers
 * GET "/api/jobs/:analyzer/start": start a job for a specific analyzer
