@@ -1,6 +1,6 @@
 ## Job Management
 * GET "/api/jobs/analyzers": get a list of all available analyzers
-* POST "/api/jobs/:analyzer/start": start a job for a specific analyzer
+* GET "/api/jobs/:analyzer/start": start a job for a specific analyzer
 * GET "/api/jobs/": get all existing jobs
 * GET "/api/jobs/:jobId": get status, startingTime, finishingTime and result of a specific job
 * DELETE "/api/jobs/:jobId": delete a specific job
@@ -10,9 +10,14 @@
 
 ## Database Access
 * GET "/api/db/tables": get the names of all tables 
+`{"tables":["<tablename1>","<tablename2>",...]}`
 * GET "/api/db/columns": get the names of all columns of all tables 
+`{"columns":["<columnname1>","<columnname2>",...]}`
 * GET "/api/db/schemas": get the names of all schemas 
+`{"schemas":["<schemaname1>","<schemaname2>",...]}`
 * GET "/api/db/data": get each table name with all column names with their datatypes
+`[{"table":"<tablename1>",
+"columns":[{"name":"<columnname1>","dataType":"<datatype>"},{"name":"<columnname2>","dataType":"<datatype>"},...]},{"table":"<tablename2>","columns":[...]},...]`
 * GET "/api/db/data/:table": get for a specific table name all column names with their datatypes and exemplary the first 10 rows of the table
 * GET "/api/db/rows/:table": get exemplary the first 10 rows of the table
 * GET "/api/db/rows/:table/:n": get exemplary the first n rows of the table
