@@ -1,6 +1,6 @@
 ## Job Management
 * GET "/api/jobs/analyzers": get a list of all available analyzers
-* GET "/api/jobs/:analyzer/start": start a job for a specific analyzer
+* POST "/api/jobs/:analyzer/start": start a job for a specific analyzer
 * GET "/api/jobs/": get all existing jobs
 * GET "/api/jobs/:jobId": get status, startingTime, finishingTime and result of a specific job
 * DELETE "/api/jobs/:jobId": delete a specific job
