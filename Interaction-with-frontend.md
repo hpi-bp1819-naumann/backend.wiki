@@ -1,7 +1,7 @@
 ## Job Management
 * GET "/api/jobs/analyzers": get a list of all available analyzers
 * POST "/api/jobs/:analyzer/start": start a job for a specific analyzer (the body has to look like this:
-`"context": "jdbc" or "spark", "table": "tablename", "column": "columnname"}`)
+`{"context": "jdbc" or "spark", "table": "tablename", "column": "columnname"}`)
 * GET "/api/jobs/": get all existing jobs
 * GET "/api/jobs/:jobId": get status, startingTime, finishingTime and result of a specific job
 * DELETE "/api/jobs/:jobId": delete a specific job
