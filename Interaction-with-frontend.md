@@ -12,21 +12,67 @@
 ## Database Access
 * GET "/api/db/tables": get the names of all tables 
 
-`{"tables":["<tablename1>","<tablename2>",...]}`
+```{"tables":["<tablename1>","<tablename2>",...]}```
 * GET "/api/db/columns": get the names of all columns of all tables 
 
-`{"columns":["<columnname1>","<columnname2>",...]}`
+```{"columns":["<columnname1>","<columnname2>",...]}```
 * GET "/api/db/schemas": get the names of all schemas 
 
-`{"schemas":["<schemaname1>","<schemaname2>",...]}`
+```{"schemas":["<schemaname1>","<schemaname2>",...]}```
 * GET "/api/db/data": get each table name with all column names with their datatypes
 
-`[{"table":"<tablename1>",
-"columns":[{"name":"<columnname1>","dataType":"<datatype>"},{"name":"<columnname2>","dataType":"<datatype>"},...]},{"table":"<tablename2>","columns":[...]},...]`
+```
+[{
+  "table":"<tablename1>",
+  "columns":[{
+    "name":"<columnname1>",
+    "dataType":"<datatype>"
+  }, {
+    "name":"<columnname2>",
+    "dataType":"<datatype>"
+  },
+  ...]
+}, {
+  "table":"<tablename2>",
+  "columns":[...]
+},
+...]
+```
 * GET "/api/db/data/:table": get for a specific table name all column names with their datatypes and exemplary the first 10 rows of the table
+
+```
+{
+  "metaData":{
+    "table":"<tablename>",
+    "columns":[{
+      "name":"<columnname1>",
+      "dataType":"<Datatype>"
+    }, {
+      "name":"<columnname2>",
+      "dataType":"<datatype>"
+    },
+    ...]
+  },
+  "rows":[
+    ["<value1ofColumn1>","<value1ofColumn2>",...],
+    ["<value2ofColumn1>","<value2ofColumn2>",...],
+    ...
+  ]
+}
+```
 * GET "/api/db/rows/:table": get exemplary the first 10 rows of the table
 * GET "/api/db/rows/:table/:n": get exemplary the first n rows of the table
+
+```
+[
+  ["<value1ofColumn1>","<value1ofColumn2>",...],
+  ["<value2ofColumn1>","<value2ofColumn2>",...],
+  ...
+]
+```
 * GET "/api/db/version/:product": get the version number of the used product, accepted product names are "jdbc" for the jdbc driver version and "db" for the database name and version number
+
+`{"db":"<dbVersion>"}` or `{"jdbc":"<jdbcVersion>"}`
 
                
 
