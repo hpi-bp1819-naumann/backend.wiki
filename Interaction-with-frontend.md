@@ -32,6 +32,16 @@
 * GET `/api/jobs/:jobID/result`: get result of a specific job
 * GET `/api/jobs/:jobID/runtime`: get the difference between finishing and start time of a specific job
 
+## Database Settings
+* GET `/api/settings/uri`: get database uri
+* POST `/api/settings/uri`: set database uri, the body has to look like this:<br>
+`{"uri": "<URI>"}`
+* GET `/api/settings/user`: get database user
+* POST `/api/settings/user`: set database user, the body has to look like this:<br>
+`{"user": "<USERNAME>"}`
+* POST `/api/settings/password`: set database password, the body has to look like this:<br>
+`{"pass": "<PASSWORD>"}`
+
 ## Database Access
 * GET `/api/db/tables`: get the names of all tables 
 ```
