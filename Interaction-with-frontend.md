@@ -36,12 +36,17 @@
 * GET `/api/settings/uri`: get database uri
 ```
 {
-    "uri": "jdbc:mariadb://localhost:3306/testdb"
+    "uri": "jdbc:postgresql://localhost:5432/food"
 }
 ```
 * POST `/api/settings/uri`: set database uri, the body has to look like this:<br>
 `{"uri": "<URI>"}`
 * GET `/api/settings/user`: get database user
+```
+{
+    "user": "dbuser"
+}
+```
 * POST `/api/settings/user`: set database user, the body has to look like this:<br>
 `{"user": "<USERNAME>"}`
 * POST `/api/settings/password`: set database password, the body has to look like this:<br>
