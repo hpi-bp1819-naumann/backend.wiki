@@ -34,6 +34,11 @@
 
 ## Database Settings
 * GET `/api/settings/uri`: get database uri
+```
+{
+    "uri": "jdbc:mariadb://localhost:3306/testdb"
+}
+```
 * POST `/api/settings/uri`: set database uri, the body has to look like this:<br>
 `{"uri": "<URI>"}`
 * GET `/api/settings/user`: get database user
