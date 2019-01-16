@@ -50,7 +50,7 @@
 * POST `/api/settings/user`: set database user, the body has to look like this:<br>
 `{"user": "<USERNAME>"}`
 * POST `/api/settings/password`: set database password, the body has to look like this:<br>
-`{"pass": "<PASSWORD>"}`
+`{"password": "<PASSWORD>"}`
 
 ## Database Access
 * GET `/api/db/tables`: get the names of all tables 
